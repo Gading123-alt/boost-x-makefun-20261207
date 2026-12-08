@@ -8,9 +8,10 @@
 // house reads POSTS.json from the repository and checks the reposts, quotes
 // and likes on X, so nothing this program writes is scored.
 //
-// The POSTS.json in this repository is still a placeholder — the four posts
-// have not been published on X yet. Replace it with the real post addresses
-// before submitting.
+// The POSTS.json in this repository lists the four published quote posts by
+// @SambiJaka85977 (published and verified 8 December 2026): Aura/Meng To,
+// Comnyang/Simon Jo, Rakazo/Elie Steinbock and Orion AI/Colton Holland —
+// each quoting its make.fun original, each original liked by the account.
 //
 // Node 22, standard library only. No network, no clock, no writes outside
 // the output directory.
